@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-label="DengueWatch: from public reports to district forecasts" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>DengueWatch: from public reports to district forecasts</title>
+<rect x="0.5" y="0.5" width="1199" height="369" rx="14" fill="#F5F9F8" stroke="#D3E2DE"/>
+<text x="40.0" y="48.0" font-size="20" fill="#0B1F24" font-weight="700" text-anchor="start">DengueWatch: from public reports to district forecasts</text>
+<text x="40.0" y="72.0" font-size="14" fill="#4B6168" font-weight="400" text-anchor="start">A weekly pipeline that collects official data, retrains the model and refreshes the dashboard.</text>
+<rect x="40.0" y="118.0" width="196.8" height="188.0" rx="12" fill="#FFFFFF" stroke="#D3E2DE"/>
+<rect x="40.0" y="118.0" width="196.8" height="5" rx="2.5" fill="#0F8A6E"/>
+<text x="56.0" y="150.0" font-size="15.5" fill="#0B1F24" font-weight="700" text-anchor="start">Data sources</text>
+<text x="56.0" y="174.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">NDCU weekly reports (PDF)</text>
+<text x="56.0" y="194.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Epidemiology Unit WER</text>
+<text x="56.0" y="214.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">2010–2025 history</text>
+<text x="56.0" y="234.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Open-Meteo weather</text>
+<text x="56.0" y="254.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Census population</text>
+<rect x="270.8" y="118.0" width="196.8" height="188.0" rx="12" fill="#FFFFFF" stroke="#D3E2DE"/>
+<rect x="270.8" y="118.0" width="196.8" height="5" rx="2.5" fill="#0F8A6E"/>
+<text x="286.8" y="150.0" font-size="15.5" fill="#0B1F24" font-weight="700" text-anchor="start">Clean &amp; merge</text>
+<text x="286.8" y="174.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">25 districts × ISO weeks</text>
+<text x="286.8" y="194.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Report parsing with</text>
+<text x="286.8" y="214.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">total checks</text>
+<text x="286.8" y="234.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">No imputed weeks</text>
+<text x="286.8" y="254.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Cases per 100,000</text>
+<rect x="501.6" y="118.0" width="196.8" height="188.0" rx="12" fill="#FFFFFF" stroke="#D3E2DE"/>
+<rect x="501.6" y="118.0" width="196.8" height="5" rx="2.5" fill="#0F8A6E"/>
+<text x="517.6" y="150.0" font-size="15.5" fill="#0B1F24" font-weight="700" text-anchor="start">Features</text>
+<text x="517.6" y="174.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Incidence lags 1–4 wks</text>
+<text x="517.6" y="194.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Neighbour districts</text>
+<text x="517.6" y="214.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Weather 2–10 wks before</text>
+<text x="517.6" y="234.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Season (sin / cos)</text>
+<rect x="732.4" y="118.0" width="196.8" height="188.0" rx="12" fill="#FFFFFF" stroke="#D3E2DE"/>
+<rect x="732.4" y="118.0" width="196.8" height="5" rx="2.5" fill="#D9534F"/>
+<text x="748.4" y="150.0" font-size="15.5" fill="#0B1F24" font-weight="700" text-anchor="start">Models</text>
+<text x="748.4" y="174.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Ridge vs Gradient Boosting</text>
+<text x="748.4" y="194.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">vs Hist GBM</text>
+<text x="748.4" y="214.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">One model per horizon</text>
+<text x="748.4" y="234.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Rolling backtest 2023+</text>
+<text x="748.4" y="254.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">80% intervals</text>
+<rect x="963.2" y="118.0" width="196.8" height="188.0" rx="12" fill="#FFFFFF" stroke="#D3E2DE"/>
+<rect x="963.2" y="118.0" width="196.8" height="5" rx="2.5" fill="#D9534F"/>
+<text x="979.2" y="150.0" font-size="15.5" fill="#0B1F24" font-weight="700" text-anchor="start">FastAPI + React</text>
+<text x="979.2" y="174.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Risk map, district outlook</text>
+<text x="979.2" y="194.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">English / සිංහල UI</text>
+<text x="979.2" y="214.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">Auth, admin updates</text>
+<text x="979.2" y="234.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="start">CSV + PDF reports</text>
+<path d="M240.8 212.0 H265.8" stroke="#9FB9B3" stroke-width="2"/>
+<path d="M259.8 207.5 L265.8 212.0 L259.8 216.5" fill="none" stroke="#9FB9B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M471.6 212.0 H496.6" stroke="#9FB9B3" stroke-width="2"/>
+<path d="M490.6 207.5 L496.6 212.0 L490.6 216.5" fill="none" stroke="#9FB9B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M702.4 212.0 H727.4" stroke="#9FB9B3" stroke-width="2"/>
+<path d="M721.4 207.5 L727.4 212.0 L721.4 216.5" fill="none" stroke="#9FB9B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M933.2 212.0 H958.2" stroke="#9FB9B3" stroke-width="2"/>
+<path d="M952.2 207.5 L958.2 212.0 L952.2 216.5" fill="none" stroke="#9FB9B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="344.0" font-size="12.5" fill="#4B6168" font-weight="400" text-anchor="middle">Educational demonstration only, not an official surveillance system.</text>
+</svg>
